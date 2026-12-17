@@ -1,0 +1,6 @@
+jax==0.12.1
+jaxlib==0.12.1
+matplotlib==3.11.2
+numpy==2.5.3
+optax==0.2.9
+pandas==3.0.5
